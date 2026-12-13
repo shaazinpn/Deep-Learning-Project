@@ -1,3 +1,3 @@
 # Deep-Learning-Project
 'Recyclable vs Non-Recyclable' classification machine learning model using CNN
-Deep_learning_project_[report].pdf
+**[View Full Project Report(PDF)](./Deep_learning_project_%5breport%5d.pdf)**
